@@ -1,0 +1,137 @@
+[
+  {
+    "id": "s1",
+    "section": "racing",
+    "sub": "Partidos",
+    "title": "El Racing gana sin brillar y eso también es una noticia",
+    "dek": "Un 1-0 sin épica, resuelto en un córner y sostenido por veinte minutos de oficio. A veces sumar es el titular.",
+    "author": "Adrián González",
+    "date": "2026-08-11",
+    "tags": [
+      "racing",
+      "crónica",
+      "sardinero"
+    ],
+    "image": "",
+    "body": "No hubo fuegos artificiales en El Sardinero y, sinceramente, tampoco hacían falta. El Racing salió a no perder y acabó ganando, que es una manera menos romántica pero mucho más rentable de entender el fútbol de agosto.\n\nEl gol llegó donde llegan los goles cuando el balón no quiere entrar de otra forma: un córner, un bloqueo bien hecho y un remate a bocajarro. Lo demás fue gestión.\n\nMe interesa más lo que pasó después del 1-0. El equipo se replegó veinte metros y aguantó sin sufrir de verdad, algo que la temporada pasada era ciencia ficción. Eso, en una plantilla joven, se llama aprendizaje.\n\nQuedan cosas por pulir: la salida desde atrás sigue siendo un ejercicio de fe y el balón parado en contra da vértigo. Pero tres puntos en la primera jornada compran paciencia, y aquí la paciencia siempre ha cotizado alto."
+  },
+  {
+    "id": "s2",
+    "section": "racing",
+    "sub": "Táctica",
+    "title": "La pizarra: por qué el doble pivote cambia el partido en el minuto 60",
+    "dek": "Un ajuste pequeño, casi invisible desde la grada, que explica el dominio del último tramo.",
+    "author": "Adrián González",
+    "date": "2026-08-10",
+    "tags": [
+      "táctica",
+      "pizarra"
+    ],
+    "image": "",
+    "body": "Desde la grada parece un cambio más. En el vídeo se ve otra cosa: el interior baja a formar doble pivote y de repente el rival deja de encontrar el pase interior que le había dado aire durante media hora.\n\nEl detalle está en las orientaciones. Con dos hombres a la altura del balón, el lateral puede saltar sin miedo y el central no queda vendido en el uno contra uno.\n\nNo es un invento nuevo ni pretende serlo. Es una solución sensata a un problema concreto, y agradece uno ver a un entrenador que corrige durante el partido y no solo en la rueda de prensa."
+  },
+  {
+    "id": "s3",
+    "section": "racing",
+    "sub": "Mercado de fichajes",
+    "title": "Cinco nombres, un presupuesto y demasiadas ganas",
+    "dek": "Lo que se puede pedir con realismo en las tres semanas que quedan de mercado.",
+    "author": "Adrián González",
+    "date": "2026-08-08",
+    "tags": [
+      "mercado",
+      "fichajes"
+    ],
+    "image": "",
+    "body": "El mercado del Racing siempre se cuenta en dos idiomas: el de la ilusión y el de la caja. Conviene traducir del primero al segundo antes de enfadarse.\n\nHace falta un central zurdo, eso lo ve cualquiera. Y un delantero que fije, no que corra.\n\nLo demás es lujo. Y el lujo, en Segunda, se paga en enero con intereses."
+  },
+  {
+    "id": "s4",
+    "section": "racing",
+    "sub": "Histórico",
+    "title": "Aquel ascenso que se contó por la radio",
+    "dek": "Antes de las notificaciones había transistores. Y funcionaban igual de bien.",
+    "author": "Adrián González",
+    "date": "2026-08-05",
+    "tags": [
+      "histórico",
+      "memoria"
+    ],
+    "image": "",
+    "body": "Mi padre guarda todavía el transistor con el que escuchó aquel ascenso. No funciona, pero sigue en el mismo cajón.\n\nCuento esto porque el fútbol que se recuerda casi nunca es el que se vio: es el que se escuchó, el que se contó en la cocina, el que alguien te describió mal y tú mejoraste con los años."
+  },
+  {
+    "id": "s5",
+    "section": "deportes",
+    "sub": "Ciclismo",
+    "title": "La Vuelta pasa por Cantabria y aquí no se sube, se sufre",
+    "dek": "Tres puertos cortos, mucha carretera estrecha y una etapa que puede reventar la general.",
+    "author": "Adrián González",
+    "date": "2026-08-09",
+    "tags": [
+      "ciclismo",
+      "vuelta"
+    ],
+    "image": "",
+    "body": "Las etapas cántabras nunca son las más duras del papel y casi siempre son las más peligrosas del recorrido real.\n\nEl motivo es simple: no hay descanso. Bajas y ya estás subiendo. El desgaste no se ve en el perfil, se ve en las caras a treinta kilómetros de meta."
+  },
+  {
+    "id": "s6",
+    "section": "deportes",
+    "sub": "Pádel",
+    "title": "El pádel dejó de ser una moda y nadie avisó a las instalaciones",
+    "dek": "Pistas llenas a las siete de la mañana y listas de espera de tres semanas.",
+    "author": "Adrián González",
+    "date": "2026-08-06",
+    "tags": [
+      "pádel"
+    ],
+    "image": "",
+    "body": "Reservar pista en Santander se ha convertido en un deporte en sí mismo, con su técnica y su madrugón.\n\nLa demanda va muy por delante de la oferta municipal, y eso siempre acaba igual: lo privado ocupa el hueco y el precio sube."
+  },
+  {
+    "id": "s7",
+    "section": "deportes",
+    "sub": "Motor",
+    "title": "El rally que se corre en carreteras que usamos a diario",
+    "dek": "Una crónica desde la cuneta, que es donde de verdad se entiende esto.",
+    "author": "Adrián González",
+    "date": "2026-08-03",
+    "tags": [
+      "motor",
+      "rally"
+    ],
+    "image": "",
+    "body": "Ver un tramo desde la cuneta cambia por completo la percepción de la velocidad. En televisión parece rápido; en directo parece imposible.\n\nY luego vuelves a casa por esa misma curva, a cuarenta por hora, y te ríes solo."
+  },
+  {
+    "id": "s8",
+    "section": "comunicacion",
+    "sub": "Periodismo",
+    "title": "Escribir rápido no es escribir mal (pero se le parece bastante)",
+    "dek": "Sobre la fluidez, el oficio y la manía de publicar antes de pensar.",
+    "author": "Adrián González",
+    "date": "2026-08-12",
+    "tags": [
+      "periodismo",
+      "oficio"
+    ],
+    "image": "",
+    "body": "La velocidad es una herramienta, no un valor. El problema aparece cuando la confundimos y empezamos a medir el trabajo por el reloj en lugar de por el texto.\n\nEscribir todos los días es lo único que he encontrado que funcione. No para publicar todos los días, sino para que el día que hay algo que contar no se te atragante el primer párrafo.\n\nEste blog nace justamente de ahí: de no querer perder el pulso."
+  },
+  {
+    "id": "s9",
+    "section": "comunicacion",
+    "sub": "Comunicación y marketing",
+    "title": "Un club también se explica por cómo comunica sus malas noticias",
+    "dek": "La nota de prensa como género literario menor y muy revelador.",
+    "author": "Adrián González",
+    "date": "2026-08-07",
+    "tags": [
+      "comunicación",
+      "clubes"
+    ],
+    "image": "",
+    "body": "Cualquiera comunica bien una victoria. Lo difícil es la lesión larga, la salida del entrenador o la subida de abonos.\n\nAhí se ve si detrás hay una estrategia o solo un community manager apagando fuegos a las once de la noche."
+  }
+]
